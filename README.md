@@ -101,6 +101,7 @@ Tools for tracing, debugging, and monitoring AI agent systems in production.
 | [LangSmith](https://smith.langchain.com/) | -- | LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications |
 | [Langfuse](https://github.com/langfuse/langfuse) | ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=) | Open-source LLM engineering platform with tracing, evals, and prompt management |
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | ![Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=flat-square&label=) | Open-source AI observability with traces, evaluations, and dataset management |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | ![Stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=flat-square&label=) | Compare n8n mission manifests and inspect the observations behind a step-level difference. |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | ![Stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=flat-square&label=) | Open-source observability for LLM applications using OpenTelemetry |
 | [Helicone](https://github.com/Helicone/helicone) | ![Stars](https://img.shields.io/github/stars/Helicone/helicone?style=flat-square&label=) | Open-source LLM observability platform with logging, caching, and rate limiting |
 
